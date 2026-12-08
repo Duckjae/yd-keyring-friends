@@ -1,0 +1,12 @@
+{
+ "version": "1.1.0",
+ "shell": "1.1.0",
+ "size": 1943797,
+ "sha256": "325c099ae3c80eae4c479e4930383ad0e63b88bc0c357409ff60dcd6043073d4",
+ "packs": [
+  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.0.pack.gz",
+  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.0.pack.gz"
+ ],
+ "notes": "",
+ "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
+}
