@@ -1,12 +1,12 @@
 {
- "version": "1.1.7",
+ "version": "1.1.8",
  "shell": "1.1.2",
- "size": 11385185,
- "sha256": "cf55eedbc7e16a2fc0f586c9b53e98829b2e9d5b151748499004b8538841362e",
+ "size": 15214333,
+ "sha256": "1517e6097da50d04a451d609e59a3889afd753043c43fb300ae17f388e4719df",
  "packs": [
-  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.7.pack.gz",
-  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.7.pack.gz"
+  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.8.pack.gz",
+  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.8.pack.gz"
  ],
- "notes": "업데이트 알림 창([지금 다시 시작]), 새 화면을 1시간마다 확인, 친구·가방이 작업 표시줄에 가리지 않게, 쿨메신저 '교직원 찾기'(행정실 추가)",
+ "notes": "새 놀이 '급식 줄을 부탁해!' (시간표의 급식 메뉴를 누르면 열려요)",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
