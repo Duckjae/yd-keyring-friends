@@ -1,12 +1,12 @@
 {
- "version": "1.1.11",
+ "version": "1.1.12",
  "shell": "1.1.2",
- "size": 16772658,
- "sha256": "017c622ddaa9ecd864ac35af0ef152429245b79bb7432090c7381fc8f0fd13d6",
+ "size": 16773103,
+ "sha256": "a61609f7da77f389be8fba8691c334566bae94238e7fad57ea91b917279459d6",
  "packs": [
-  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.11.pack.gz",
-  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.11.pack.gz"
+  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.12.pack.gz",
+  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.12.pack.gz"
  ],
- "notes": "새 숨은 친구 '오리' (모든 친구가 함께 5리 걷기) · 급식 게임에 오리 추가",
+ "notes": "급식 게임: 새치기는 혼자 한 명만 · 줄 뒤에서부터 느낌표 표시",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
