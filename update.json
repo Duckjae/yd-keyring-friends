@@ -1,12 +1,12 @@
 {
- "version": "1.1.8",
+ "version": "1.1.9",
  "shell": "1.1.2",
- "size": 15214333,
- "sha256": "1517e6097da50d04a451d609e59a3889afd753043c43fb300ae17f388e4719df",
+ "size": 15380221,
+ "sha256": "e81fffa88b00b9b3278ed27fb84631bdfc2a87d1e83ae676d87a03dc13379530",
  "packs": [
-  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.8.pack.gz",
-  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.8.pack.gz"
+  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.9.pack.gz",
+  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.9.pack.gz"
  ],
- "notes": "새 놀이 '급식 줄을 부탁해!' (시간표의 급식 메뉴를 누르면 열려요)",
+ "notes": "급식 게임 새 디자인 · 컨트롤러 칸 추가 · 단추 클릭 개선",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
