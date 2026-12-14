@@ -1,12 +1,12 @@
 {
- "version": "1.1.6",
+ "version": "1.1.7",
  "shell": "1.1.2",
- "size": 11383812,
- "sha256": "028e713227204e4fa42bcac062eb9414cf19f0460805669cbe13c5e104fd90c0",
+ "size": 11385185,
+ "sha256": "cf55eedbc7e16a2fc0f586c9b53e98829b2e9d5b151748499004b8538841362e",
  "packs": [
-  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.6.pack.gz",
-  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.6.pack.gz"
+  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.7.pack.gz",
+  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.7.pack.gz"
  ],
- "notes": "쿨메신저 '교직원 찾기'(행정실 추가), 움직이는 모습으로 고정하면 걸을 때 대사, 설정에서 가방을 누르면 가방 설정으로 이동",
+ "notes": "업데이트 알림 창([지금 다시 시작]), 새 화면을 1시간마다 확인, 친구·가방이 작업 표시줄에 가리지 않게, 쿨메신저 '교직원 찾기'(행정실 추가)",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
