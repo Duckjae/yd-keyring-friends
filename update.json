@@ -1,12 +1,12 @@
 {
- "version": "1.1.12",
+ "version": "1.1.13",
  "shell": "1.1.2",
- "size": 16773103,
- "sha256": "a61609f7da77f389be8fba8691c334566bae94238e7fad57ea91b917279459d6",
+ "size": 17162953,
+ "sha256": "0e94bc207cdb98c86f7381813e207c95a6fbff0621ea95352f2929d18cb848dd",
  "packs": [
-  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.12.pack.gz",
-  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.12.pack.gz"
+  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.13.pack.gz",
+  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.13.pack.gz"
  ],
- "notes": "급식 게임: 새치기는 혼자 한 명만 · 줄 뒤에서부터 느낌표 표시",
+ "notes": "계란·병아리·중닭·수탉 새 디자인 · 급식 게임 새 그림 · 결과 화면 오늘의 급식 카드",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
