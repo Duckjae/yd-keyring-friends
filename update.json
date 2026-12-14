@@ -1,12 +1,12 @@
 {
- "version": "1.1.5",
+ "version": "1.1.6",
  "shell": "1.1.2",
- "size": 11383619,
- "sha256": "1bc8c0ccd193ab55df4358e3214bc54242e3c569a43d828b58b05dd2fcbae8b1",
+ "size": 11383812,
+ "sha256": "028e713227204e4fa42bcac062eb9414cf19f0460805669cbe13c5e104fd90c0",
  "packs": [
-  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.5.pack.gz",
-  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.5.pack.gz"
+  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.6.pack.gz",
+  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.6.pack.gz"
  ],
- "notes": "쿨메신저 접속자·전화번호에 선생님 자리(부서·건물) 표시, 여러 모니터에서 고른 모니터에 풀기, 새 걷기 그림",
+ "notes": "쿨메신저 '교직원 찾기'(행정실 추가), 움직이는 모습으로 고정하면 걸을 때 대사, 설정에서 가방을 누르면 가방 설정으로 이동",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
