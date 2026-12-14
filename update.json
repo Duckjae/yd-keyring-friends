@@ -1,12 +1,12 @@
 {
- "version": "1.1.0",
- "shell": "1.1.0",
- "size": 1943797,
- "sha256": "325c099ae3c80eae4c479e4930383ad0e63b88bc0c357409ff60dcd6043073d4",
+ "version": "1.1.3",
+ "shell": "1.1.2",
+ "size": 11382463,
+ "sha256": "87ac7af51a99ee20c8b0412f7f919df6a31a52abad144cf4c3cd31f5f6496405",
  "packs": [
-  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.0.pack.gz",
-  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.0.pack.gz"
+  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.3.pack.gz",
+  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.3.pack.gz"
  ],
- "notes": "",
+ "notes": "새 걷기 그림(병아리·중닭·수탉·펭귄·거북이), 말풍선 크기 맞춤, 제자리에서 기능 창 한꺼번에 안 열림, 시간표 시험 화면 정리, 가방 뒤 키링 정리",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
