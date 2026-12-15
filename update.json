@@ -1,12 +1,12 @@
 {
- "version": "1.1.18",
+ "version": "1.1.19",
  "shell": "1.1.2",
- "size": 23675468,
- "sha256": "0a0aa1db1977d942d2156c720436e6b472062f48a35517006b37ae4102e2034c",
+ "size": 24321834,
+ "sha256": "11aae5d2bf8851a0c756730e81a9524963e50b99dbd01b6a5ab5303b221d62b4",
  "packs": [
-  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.18.pack.gz",
-  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.18.pack.gz"
+  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.19.pack.gz",
+  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.19.pack.gz"
  ],
- "notes": "날씨 창 봉제 인형 날씨 판(오트밀 이름표, 한 칸·두 칸, 날씨 인형 15종, 상황별 안내 띠), 가방 모드 체크 = 가방에 함께(앞 키링 5개 · 나머지는 가방 안)",
+ "notes": "새 숨은 친구 물개(오후 5시 이후 실행하면 발견)",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
