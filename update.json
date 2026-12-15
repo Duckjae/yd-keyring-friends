@@ -1,12 +1,12 @@
 {
- "version": "1.1.14",
+ "version": "1.1.15",
  "shell": "1.1.2",
- "size": 20742719,
- "sha256": "2dd5a8f7b03e1faeac7a7e262c035b105ef4ffb67b8881887a28a04b7d4d0b64",
+ "size": 20742732,
+ "sha256": "f16e7b8cc04865356478b626337a198d0c48a42f923509867594e2da35243521",
  "packs": [
-  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.14.pack.gz",
-  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.14.pack.gz"
+  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.15.pack.gz",
+  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.15.pack.gz"
  ],
- "notes": "교내 순위 새 디자인 · 미스터배 발견 조건 · 새 말풍선 · 수탉 새 디자인 · 봉제 인형 테마(달력)",
+ "notes": "봉제 인형 테마에서 시간표·쿨메신저 글자가 안 보이던 문제 수정",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
