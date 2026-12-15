@@ -4,8 +4,8 @@
  "size": 71755971,
  "sha256": "2b1c97679893e816ab0ff17ea50a313a398906c0bd87f807fd87400de3a7e605",
  "packs": [
-  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.21.pack.gz",
-  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.21.pack.gz"
+  "https://github.com/Duckjae/yd-keyring-friends/releases/download/v1.1.21/app-1.1.21.pack.gz",
+  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.21.pack.gz"
  ],
  "notes": "분홍 양 탈 보완: 펭귄·치킨 제자리, 상어 세절기 애니메이션 전체, 걸음 자세별 완성본 · 꾸미기 탭 · 계산기 · 세절맛죠슴다 · 급식 새 학생",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
