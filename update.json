@@ -1,12 +1,12 @@
 {
- "version": "1.1.23",
+ "version": "1.1.24",
  "shell": "1.1.2",
- "size": 78392495,
- "sha256": "1d38c62a96552712c65fb8f8d0d4e211a4059f0eac0d9197722715fe84069453",
+ "size": 78393270,
+ "sha256": "400cd874666894127f1002e17dab7ca3f13b8e4be341f5366ed63b83ebf2a3ee",
  "packs": [
-  "https://github.com/Duckjae/yd-keyring-friends/releases/download/v1.1.23/app-1.1.23.pack.gz",
-  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.23.pack.gz"
+  "https://github.com/Duckjae/yd-keyring-friends/releases/download/v1.1.24/app-1.1.24.pack.gz",
+  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.24.pack.gz"
  ],
- "notes": "세절기 투입 안내판 · 상어/기린 새 말풍선 · 상어 소환 · 가방 복귀 애니메이션 · 상어 옮기기·고정·부르기 · 스킨 씌우기/벗기기 · 친구 칸 크기 통일 · 예전 프로그램에서도 끝내기로 상어 해금",
+ "notes": "세절기 투입 안내판 · 상어/기린 새 말풍선 · 상어 소환 · 가방 복귀 · 상어 옮기기·고정·부르기 · 스킨 씌우기/벗기기 · 친구 칸 크기 통일 · 달력 제목 잘림 고침 · 타이머 도는 친구 집 단추 확인창 · 예전 프로그램에서도 끝내기로 상어 해금",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
