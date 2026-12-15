@@ -1,12 +1,12 @@
 {
- "version": "1.1.16",
+ "version": "1.1.17",
  "shell": "1.1.2",
- "size": 20779433,
- "sha256": "6eec3c7c5bfcae5838347aa2d087aeaafbaac58d65c4cd989a8a53bfc872988b",
+ "size": 22793184,
+ "sha256": "f9e898df315a962be4c0d2497f0e26005274dfa700ff6108716041ce8d54ee4d",
  "packs": [
-  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.16.pack.gz",
-  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.16.pack.gz"
+  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.17.pack.gz",
+  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.17.pack.gz"
  ],
- "notes": "기능 창 봉제 인형 테마(달력·사이트·날씨 그림·타이머), 기능 창 닫기 버튼 제거, 기능 켜짐·꺼짐 봉제 패치, 기능 창 투명도 10~90%",
+ "notes": "위젯 안쪽 봉제 인형 디자인(시간표 8화면·접속자·교직원 찾기·날씨 한 칸/두 칸), 급식 줄을 부탁해! 봉제 인형 디자인, 지잉카앙 발견 조건 변경, 암탉 대답 대사 복구, 설정 사이트 아이콘 크기 수정",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
