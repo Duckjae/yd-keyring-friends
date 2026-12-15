@@ -1,12 +1,12 @@
 {
- "version": "1.1.20",
+ "version": "1.1.21",
  "shell": "1.1.2",
- "size": 24322466,
- "sha256": "cf7072266b700f3c9976be1e5f94285255fb9746ddab176b50ae4070b406a0fe",
+ "size": 71755971,
+ "sha256": "2b1c97679893e816ab0ff17ea50a313a398906c0bd87f807fd87400de3a7e605",
  "packs": [
-  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.20.pack.gz",
-  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.20.pack.gz"
+  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.21.pack.gz",
+  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.21.pack.gz"
  ],
- "notes": "설정에 '컴퓨터를 켜면 자동 실행' (Store 1.1.3 엔진부터), 물개 제자리 대사 추가, 가방 체크를 다시 '켜면 바탕화면 · 끄면 키링'으로",
+ "notes": "분홍 양 탈 보완: 펭귄·치킨 제자리, 상어 세절기 애니메이션 전체, 걸음 자세별 완성본 · 꾸미기 탭 · 계산기 · 세절맛죠슴다 · 급식 새 학생",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
