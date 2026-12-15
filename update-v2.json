@@ -1,7 +1,7 @@
 {
- "version": "1.1.26",
+ "version": "1.1.27",
  "shell": "1.1.5",
- "notes": "프로그램 1.1.5: 업데이트를 바뀐 파일만 작게 받아요 · 상어 안내 창 단추 고침",
+ "notes": "세절기에 파일이 안 들어가던 문제 고침(프로그램 1.1.6) · 상어 안내를 말풍선으로 · 가방 확성기로 상어 바로 복귀 · 확성기도 타이머 해제 확인 · 시간표 '학사 일정' · 급식 게임 닫기 단추 자리 · 물개 대사",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu",
  "base": {
   "version": "1.1.25",
@@ -23,6 +23,18 @@
     [
      "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.25-1.1.26-1.part",
      "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.25-1.1.26-1.part"
+    ]
+   ]
+  },
+  {
+   "from": "1.1.26",
+   "to": "1.1.27",
+   "size": 337393,
+   "sha256": "dbcadc00c7d7d526dc095e235b7b2e3bf850db89d4d2823c5607a41bbff3fdf0",
+   "parts": [
+    [
+     "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.26-1.1.27-1.part",
+     "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.26-1.1.27-1.part"
     ]
    ]
   }
