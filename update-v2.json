@@ -29,8 +29,8 @@
   {
    "from": "1.1.26",
    "to": "1.1.27",
-   "size": 337393,
-   "sha256": "dbcadc00c7d7d526dc095e235b7b2e3bf850db89d4d2823c5607a41bbff3fdf0",
+   "size": 337339,
+   "sha256": "fec6fe0df36e2efe4907a0f3d87a1c1dd93fe9e85250a7d55560cd00011bf6eb",
    "parts": [
     [
      "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.26-1.1.27-1.part",
