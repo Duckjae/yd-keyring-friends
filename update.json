@@ -1,12 +1,8 @@
 {
- "version": "1.1.25",
- "shell": "1.1.2",
- "size": 78393292,
- "sha256": "fa9edcffe8ff2086c1c0828a8dd228a8e7dc8481fdb934f5c52f17e6474fc118",
- "packs": [
-  "https://github.com/Duckjae/yd-keyring-friends/releases/download/v1.1.25/app-1.1.25.pack.gz",
-  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.25.pack.gz"
- ],
- "notes": "상어 안내 창 단추가 눌리지 않던 문제 고침",
+ "version": "1.1.26",
+ "shell": "1.1.5",
+ "size": 0,
+ "packs": [],
+ "notes": "프로그램 1.1.5: 업데이트를 바뀐 파일만 작게 받아요 · 상어 안내 창 단추 고침",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
