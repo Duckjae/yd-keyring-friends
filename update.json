@@ -1,12 +1,12 @@
 {
- "version": "1.1.13",
+ "version": "1.1.15",
  "shell": "1.1.2",
- "size": 17162953,
- "sha256": "0e94bc207cdb98c86f7381813e207c95a6fbff0621ea95352f2929d18cb848dd",
+ "size": 20742719,
+ "sha256": "666904ada795ad044bf86395e5f9306e26c1137db5c0c91f8c37edcf4f5a5b30",
  "packs": [
-  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.13.pack.gz",
-  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.13.pack.gz"
+  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.15.pack.gz",
+  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.15.pack.gz"
  ],
- "notes": "계란·병아리·중닭·수탉 새 디자인 · 급식 게임 새 그림 · 결과 화면 오늘의 급식 카드",
+ "notes": "수탉 새 디자인 · 봉제 인형 테마 (1단계: 달력)",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
