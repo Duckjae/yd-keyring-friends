@@ -1,12 +1,12 @@
 {
- "version": "1.1.19",
+ "version": "1.1.20",
  "shell": "1.1.2",
- "size": 24321834,
- "sha256": "11aae5d2bf8851a0c756730e81a9524963e50b99dbd01b6a5ab5303b221d62b4",
+ "size": 24322466,
+ "sha256": "cf7072266b700f3c9976be1e5f94285255fb9746ddab176b50ae4070b406a0fe",
  "packs": [
-  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.19.pack.gz",
-  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.19.pack.gz"
+  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.20.pack.gz",
+  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.20.pack.gz"
  ],
- "notes": "새 숨은 친구 물개(오후 5시 이후 실행하면 발견)",
+ "notes": "설정에 '컴퓨터를 켜면 자동 실행' (Store 1.1.3 엔진부터), 물개 제자리 대사 추가, 가방 체크를 다시 '켜면 바탕화면 · 끄면 키링'으로",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
