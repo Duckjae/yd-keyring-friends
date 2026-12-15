@@ -1,7 +1,7 @@
 {
- "version": "1.1.27",
+ "version": "1.1.28",
  "shell": "1.1.5",
- "notes": "세절기에 파일이 안 들어가던 문제 고침(프로그램 1.1.6) · 상어 안내를 말풍선으로 · 가방 확성기로 상어 바로 복귀 · 확성기도 타이머 해제 확인 · 시간표 '학사 일정' · 급식 게임 닫기 단추 자리 · 물개 대사",
+ "notes": "세절기: 카운트다운 옆 [복구] 단추 · 0~99분 · 삭제 확인 문구 바꾸기/없애기 · 설정 창에서 바로 · 친구마다 크기",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu",
  "base": {
   "version": "1.1.25",
@@ -35,6 +35,18 @@
     [
      "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.26-1.1.27-1.part",
      "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.26-1.1.27-1.part"
+    ]
+   ]
+  },
+  {
+   "from": "1.1.27",
+   "to": "1.1.28",
+   "size": 269894,
+   "sha256": "3e0138fc4f89d064edbdfb2cb3904f19dad6b52694750de3c11eb731e078e8f5",
+   "parts": [
+    [
+     "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.27-1.1.28-1.part",
+     "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.27-1.1.28-1.part"
     ]
    ]
   }
