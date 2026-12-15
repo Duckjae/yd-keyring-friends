@@ -1,12 +1,12 @@
 {
- "version": "1.1.15",
+ "version": "1.1.16",
  "shell": "1.1.2",
- "size": 20742732,
- "sha256": "f16e7b8cc04865356478b626337a198d0c48a42f923509867594e2da35243521",
+ "size": 20779433,
+ "sha256": "6eec3c7c5bfcae5838347aa2d087aeaafbaac58d65c4cd989a8a53bfc872988b",
  "packs": [
-  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.15.pack.gz",
-  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.15.pack.gz"
+  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.16.pack.gz",
+  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.16.pack.gz"
  ],
- "notes": "봉제 인형 테마에서 시간표·쿨메신저 글자가 안 보이던 문제 수정",
+ "notes": "기능 창 봉제 인형 테마(달력·사이트·날씨 그림·타이머), 기능 창 닫기 버튼 제거, 기능 켜짐·꺼짐 봉제 패치, 기능 창 투명도 10~90%",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
