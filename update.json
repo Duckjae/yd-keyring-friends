@@ -1,12 +1,12 @@
 {
- "version": "1.1.17",
+ "version": "1.1.18",
  "shell": "1.1.2",
- "size": 22793184,
- "sha256": "f9e898df315a962be4c0d2497f0e26005274dfa700ff6108716041ce8d54ee4d",
+ "size": 23675468,
+ "sha256": "0a0aa1db1977d942d2156c720436e6b472062f48a35517006b37ae4102e2034c",
  "packs": [
-  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.17.pack.gz",
-  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.17.pack.gz"
+  "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/app-1.1.18.pack.gz",
+  "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/app-1.1.18.pack.gz"
  ],
- "notes": "위젯 안쪽 봉제 인형 디자인(시간표 8화면·접속자·교직원 찾기·날씨 한 칸/두 칸), 급식 줄을 부탁해! 봉제 인형 디자인, 지잉카앙 발견 조건 변경, 암탉 대답 대사 복구, 설정 사이트 아이콘 크기 수정",
+ "notes": "날씨 창 봉제 인형 날씨 판(오트밀 이름표, 한 칸·두 칸, 날씨 인형 15종, 상황별 안내 띠), 가방 모드 체크 = 가방에 함께(앞 키링 5개 · 나머지는 가방 안)",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
