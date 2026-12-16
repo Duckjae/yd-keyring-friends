@@ -1,8 +1,8 @@
 {
- "version": "1.1.43",
+ "version": "1.1.44",
  "shell": "1.1.5",
  "size": 0,
  "packs": [],
- "notes": "꺼낸 친구 기능 창끼리 겹치지 않게 · 고정한 친구는 다시 꺼내면 고정했던 자리로 · 설정에서 고정한 친구를 넣을 때 한 번 더 확인",
+ "notes": "DBpia 학교 인증 상태를 제대로 표시 · 물개 대사 수정",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
