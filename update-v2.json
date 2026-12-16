@@ -1,7 +1,7 @@
 {
- "version": "1.1.31",
+ "version": "1.1.32",
  "shell": "1.1.5",
- "notes": "숨은 친구 코드가 깨져 보이던 문제 고침 · 물개 고정 8방향 회전 · 세절기 창 크기 조절 · 소화 중에 더 넣으면 남은 시간 새로(프로그램 1.1.7) · 친구 두 번 누르면 그 친구 설정 · 스킨 칸 · '쿨메 접속자 · 부서 위치' · 설정 설명 정리",
+ "notes": "가방 위 택배 상자로 새 버전 알림(받는 중 · 도착 · 다시 시작) · 새 친구 · 놀이가 열리면 가방 옆 리본 선물 상자 · 세절기 소화 중에 더 넣으면 남은 시간 새로(프로그램 1.1.7) · 물개 고정 8방향 · 숨은 친구 코드 표시 고침",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu",
  "base": {
   "version": "1.1.25",
@@ -64,13 +64,13 @@
   },
   {
    "from": "1.1.30",
-   "to": "1.1.31",
-   "size": 1146737,
-   "sha256": "2d6ce42055fb82a5ea1b32cc3473c23c1c28de83bd7678fd0158d7a293b992e1",
+   "to": "1.1.32",
+   "size": 1291835,
+   "sha256": "d3c73e3543cc3ce91742fa6729ffc13c4bddcbe6e3e598f93dab3113161a36bf",
    "parts": [
     [
-     "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.30-1.1.31-1.part",
-     "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.30-1.1.31-1.part"
+     "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.30-1.1.32-1.part",
+     "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.30-1.1.32-1.part"
     ]
    ]
   }
