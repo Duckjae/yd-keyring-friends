@@ -1,8 +1,8 @@
 {
- "version": "1.1.35",
+ "version": "1.1.36",
  "shell": "1.1.5",
  "size": 0,
  "packs": [],
- "notes": "자동 실행을 앱이 직접 못 켜는 PC에서는 Windows 시작 앱 설정을 열어 줌",
+ "notes": "상어 고정핀 · 이동 단추가 소화 시간 · 세절기와 겹치지 않게",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }

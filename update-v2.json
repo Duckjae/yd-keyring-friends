@@ -1,7 +1,7 @@
 {
- "version": "1.1.35",
+ "version": "1.1.36",
  "shell": "1.1.5",
- "notes": "자동 실행을 앱이 직접 못 켜는 PC에서는 Windows 시작 앱 설정을 열어 줌",
+ "notes": "상어 고정핀 · 이동 단추가 소화 시간 · 세절기와 겹치지 않게",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu",
  "base": {
   "version": "1.1.25",
@@ -107,6 +107,18 @@
     [
      "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.35.part",
      "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.35.part"
+    ]
+   ]
+  },
+  {
+   "from": "1.1.35",
+   "to": "1.1.36",
+   "size": 269576,
+   "sha256": "630b4aeb47cdbdb4c890f329056f4d0745c29aeacb9796bbd1580c2c95ead20b",
+   "parts": [
+    [
+     "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.36.part",
+     "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.36.part"
     ]
    ]
   }
