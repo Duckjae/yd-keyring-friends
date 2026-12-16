@@ -1,7 +1,7 @@
 {
- "version": "1.1.42",
+ "version": "1.1.43",
  "shell": "1.1.5",
- "notes": "웹 화면이 창을 따라 움직이고 크기도 맞춰요 · 리로스쿨 학교 아이디 로그인 (프로그램 1.1.10) · 인터넷 창에서 열기 · 최근 검색어 숨기기 · 초기화 코드 뒤 바로 다시 해금",
+ "notes": "꺼낸 친구 기능 창끼리 겹치지 않게 · 고정한 친구는 다시 꺼내면 고정했던 자리로 · 설정에서 고정한 친구를 넣을 때 한 번 더 확인",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu",
  "base": {
   "version": "1.1.25",
@@ -191,6 +191,18 @@
     [
      "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.42.part",
      "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.42.part"
+    ]
+   ]
+  },
+  {
+   "from": "1.1.42",
+   "to": "1.1.43",
+   "size": 282703,
+   "sha256": "1a1617fe851e0591a99455ff92f5e63abe544c68219468217774742da5d0c128",
+   "parts": [
+    [
+     "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.43.part",
+     "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.43.part"
     ]
    ]
   }
