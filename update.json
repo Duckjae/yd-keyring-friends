@@ -1,8 +1,8 @@
 {
- "version": "1.1.41",
+ "version": "1.1.42",
  "shell": "1.1.5",
  "size": 0,
  "packs": [],
- "notes": "오리 = DBpia 논문 검색 · 미스터배 = 우리 학교 도서 검색 (창 안에서 보려면 프로그램 1.1.9)",
+ "notes": "웹 화면이 창을 따라 움직이고 크기도 맞춰요 · 리로스쿨 학교 아이디 로그인 (프로그램 1.1.10) · 인터넷 창에서 열기 · 최근 검색어 숨기기 · 초기화 코드 뒤 바로 다시 해금",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
