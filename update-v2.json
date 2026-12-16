@@ -1,7 +1,7 @@
 {
- "version": "1.1.32",
+ "version": "1.1.33",
  "shell": "1.1.5",
- "notes": "가방 위 택배 상자로 새 버전 알림(받는 중 · 도착 · 다시 시작) · 새 친구 · 놀이가 열리면 가방 옆 리본 선물 상자 · 세절기 소화 중에 더 넣으면 남은 시간 새로(프로그램 1.1.7) · 물개 고정 8방향 · 숨은 친구 코드 표시 고침",
+ "notes": "스킨 칸 그림이 비어 보이던 문제 고침 · 스킨 소개 그림을 기본 양 탈로",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu",
  "base": {
   "version": "1.1.25",
@@ -71,6 +71,18 @@
     [
      "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.30-1.1.32-1.part",
      "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.30-1.1.32-1.part"
+    ]
+   ]
+  },
+  {
+   "from": "1.1.32",
+   "to": "1.1.33",
+   "size": 279789,
+   "sha256": "89d19bbfce780742877cc37a85257f0b3fc4b5f0e6f0f913db4bc6d85d7ca7d8",
+   "parts": [
+    [
+     "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.32-1.1.33-1.part",
+     "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.32-1.1.33-1.part"
     ]
    ]
   }
