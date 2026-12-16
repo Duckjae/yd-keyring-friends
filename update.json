@@ -1,8 +1,8 @@
 {
- "version": "1.1.47",
+ "version": "1.1.48",
  "shell": "1.1.5",
  "size": 0,
  "packs": [],
- "notes": "가상 PC(Parallels) 모드: 친구 · 상자 둘레 회색 네모 없애고 가장자리 더 매끈하게 · 리로스쿨: 학교 서버 확인 전에는 '확인 중' 표시, 모두 선택이 접힌 상태에서도 동작, '모두 접기' 이름 통일",
+ "notes": "가상 PC(Parallels) 모드: 친구 · 가방 가장자리 검은 테 없애고, 프로그램 1.1.13에서는 훨씬 촘촘하게 잘라 그림 깨짐 줄임",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }

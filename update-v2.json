@@ -1,7 +1,7 @@
 {
- "version": "1.1.47",
+ "version": "1.1.48",
  "shell": "1.1.5",
- "notes": "가상 PC(Parallels) 모드: 친구 · 상자 둘레 회색 네모 없애고 가장자리 더 매끈하게 · 리로스쿨: 학교 서버 확인 전에는 '확인 중' 표시, 모두 선택이 접힌 상태에서도 동작, '모두 접기' 이름 통일",
+ "notes": "가상 PC(Parallels) 모드: 친구 · 가방 가장자리 검은 테 없애고, 프로그램 1.1.13에서는 훨씬 촘촘하게 잘라 그림 깨짐 줄임",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu",
  "base": {
   "version": "1.1.25",
@@ -251,6 +251,18 @@
     [
      "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.47.part",
      "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.47.part"
+    ]
+   ]
+  },
+  {
+   "from": "1.1.47",
+   "to": "1.1.48",
+   "size": 289684,
+   "sha256": "c77e72f459aefb8380997c8d452e7446b02faf6b6ec49133dfb23ca6fc284211",
+   "parts": [
+    [
+     "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.48.part",
+     "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.48.part"
     ]
    ]
   }
