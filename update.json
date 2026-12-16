@@ -1,8 +1,8 @@
 {
- "version": "1.1.36",
+ "version": "1.1.37",
  "shell": "1.1.5",
  "size": 0,
  "packs": [],
- "notes": "상어 고정핀 · 이동 단추가 소화 시간 · 세절기와 겹치지 않게",
+ "notes": "세절기 묶음 수(×2)가 [복구]와 겹치지 않게 소화 시간 왼쪽으로",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
