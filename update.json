@@ -1,8 +1,8 @@
 {
- "version": "1.1.45",
+ "version": "1.1.46",
  "shell": "1.1.5",
  "size": 0,
  "packs": [],
- "notes": "우리로 데려가기 하면 처음 창을 모니터 한가운데에 · 설정 › 기타에 그래픽 가속 끄기 (Parallels 같은 가상 PC용, 프로그램 1.1.11)",
+ "notes": "리로스쿨 연락처 · 사진 새 디자인(학생증 카드 · 크게 보기), 모두 접기 버튼, 상벌점 메모 한 줄 입력 · DBpia · 도서 검색 새 단추(뒤로 · 처음 · 학교 인증) · 가방 아래 선물 상자 화면 안으로 · 가상 PC(Parallels) 모드에서 창 둘레만 보이게(프로그램 1.1.12 필요)",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
