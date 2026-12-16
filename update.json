@@ -1,8 +1,8 @@
 {
- "version": "1.1.33",
+ "version": "1.1.34",
  "shell": "1.1.5",
  "size": 0,
  "packs": [],
- "notes": "스킨 칸 그림이 비어 보이던 문제 고침 · 스킨 소개 그림을 기본 양 탈로",
+ "notes": "'새 친구 준비 중'을 누른 뒤 설정 창을 옮기면 그림이 혼자 떠 있던 문제 고침",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
