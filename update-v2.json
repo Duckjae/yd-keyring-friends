@@ -1,7 +1,7 @@
 {
- "version": "1.1.38",
+ "version": "1.1.41",
  "shell": "1.1.5",
- "notes": "자동 실행을 켜는 방법 안내창 (Windows 시작 앱에서 끔 → 켬)",
+ "notes": "오리 = DBpia 논문 검색 · 미스터배 = 우리 학교 도서 검색 (창 안에서 보려면 프로그램 1.1.9)",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu",
  "base": {
   "version": "1.1.25",
@@ -143,6 +143,42 @@
     [
      "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.38.part",
      "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.38.part"
+    ]
+   ]
+  },
+  {
+   "from": "1.1.38",
+   "to": "1.1.39",
+   "size": 1406761,
+   "sha256": "b4ae4872b413f5cb25e6c327ad98b1e6b0174b19a43a3dbf78e2ae9baae02852",
+   "parts": [
+    [
+     "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.39.part",
+     "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.39.part"
+    ]
+   ]
+  },
+  {
+   "from": "1.1.39",
+   "to": "1.1.40",
+   "size": 194283,
+   "sha256": "1b6f28b9d96a88ed91fe78692143134d595876bafc5734504a8f7f4ff0a7e565",
+   "parts": [
+    [
+     "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.40.part",
+     "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.40.part"
+    ]
+   ]
+  },
+  {
+   "from": "1.1.40",
+   "to": "1.1.41",
+   "size": 336260,
+   "sha256": "46ee63633480bca980f794c15f31cc71d6770cc44aebcedc37b6507827491289",
+   "parts": [
+    [
+     "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.41.part",
+     "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.41.part"
     ]
    ]
   }
