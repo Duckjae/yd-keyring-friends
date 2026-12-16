@@ -1,8 +1,8 @@
 {
- "version": "1.1.37",
+ "version": "1.1.38",
  "shell": "1.1.5",
  "size": 0,
  "packs": [],
- "notes": "세절기 묶음 수(×2)가 [복구]와 겹치지 않게 소화 시간 왼쪽으로",
+ "notes": "자동 실행을 켜는 방법 안내창 (Windows 시작 앱에서 끔 → 켬)",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
