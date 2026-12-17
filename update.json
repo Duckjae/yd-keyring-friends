@@ -1,8 +1,8 @@
 {
- "version": "1.1.59",
+ "version": "1.1.60",
  "shell": "1.1.5",
  "size": 0,
  "packs": [],
- "notes": "토토 교표 위치 변경: 귀 교표를 모든 방향에서 없애고, 고정 모드 나무 책상 앞판 가운데에 교표 적용 (원화에 합성된 그림 사용)",
+ "notes": "물개 대사 '교무부에 있을 때는 원, 투, 다 했다구요!' 삭제",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
