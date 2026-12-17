@@ -1,7 +1,7 @@
 {
- "version": "1.1.58",
+ "version": "1.1.59",
  "shell": "1.1.5",
- "notes": "14명 모두 같은 규격의 전용 말풍선(친구 얼굴 · 장면 장식, 한 줄 · 두 줄 · 세 줄 · 좁은 화면) · 고정핀 옆 얼굴 단추로 친구별 대사 켜기 · 끄기 (세절맛죠슴다 기능 알림은 그대로) · 토토 달리기 새 원화 40장 · 발자국은 발을 뗄 때 · 그래픽깨지라프 색연필 교표 · 세절맛죠슴다 자수 교표 · 교사용 계산기 성적 산출",
+ "notes": "토토 교표 위치 변경: 귀 교표를 모든 방향에서 없애고, 고정 모드 나무 책상 앞판 가운데에 교표 적용 (원화에 합성된 그림 사용)",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu",
  "base": {
   "version": "1.1.25",
@@ -383,6 +383,18 @@
     [
      "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.58.part",
      "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.58.part"
+    ]
+   ]
+  },
+  {
+   "from": "1.1.58",
+   "to": "1.1.59",
+   "size": 1197659,
+   "sha256": "918a9b2855a605ac82cc64b0804ae485730c8aa8b1e549a961acbbd0fc702a2b",
+   "parts": [
+    [
+     "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.59.part",
+     "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.59.part"
     ]
    ]
   }
