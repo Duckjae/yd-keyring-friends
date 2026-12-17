@@ -3,6 +3,6 @@
  "shell": "1.1.5",
  "size": 0,
  "packs": [],
- "notes": "가상 PC(Parallels) 모드: 친구 · 가방 둘레 회색 테와 떠다니는 작은 회색 점 없앰, 집 · 소리 단추 뒤 회색 네모 없앰",
+ "notes": "가상 PC(Parallels) 모드: 친구 · 가방 둘레 회색 테와 작은 회색 점 없앰, 집 · 소리 단추 뒤 회색 네모 없앰, 프로그램 1.1.13에서는 1px 단위로 잘라 가장자리 계단 거의 없앰",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
