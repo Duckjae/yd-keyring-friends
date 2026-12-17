@@ -1,5 +1,5 @@
 {
- "version": "1.1.53",
+ "version": "1.1.54",
  "shell": "1.1.5",
  "notes": "가상 PC(Parallels) 모드: 친구 · 가방 둘레 회색 테와 작은 회색 점 없앰, 집 · 소리 단추 뒤 회색 네모 없앰, 프로그램 1.1.13에서는 1px 단위로 잘라 가장자리 계단 거의 없앰",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu",
@@ -323,6 +323,18 @@
     [
      "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.53.part",
      "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.53.part"
+    ]
+   ]
+  },
+  {
+   "from": "1.1.53",
+   "to": "1.1.54",
+   "size": 290189,
+   "sha256": "5fddf04cf818f4cb082b865dd51195e8a08c4496f985412c615246cd32b177a4",
+   "parts": [
+    [
+     "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.54.part",
+     "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.54.part"
     ]
    ]
   }
