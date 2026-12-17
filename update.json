@@ -1,8 +1,8 @@
 {
- "version": "1.1.48",
+ "version": "1.1.49",
  "shell": "1.1.5",
  "size": 0,
  "packs": [],
- "notes": "가상 PC(Parallels) 모드: 친구 · 가방 가장자리 검은 테 없애고, 프로그램 1.1.13에서는 훨씬 촘촘하게 잘라 그림 깨짐 줄임",
+ "notes": "새 기능 안내 창에서 친구 이름과 기능이 붙어 보이던 것 고침 (양동 눈사람 → 계산기) · 사용 방법의 대사 바꾸기 설명에 NaN이 보이던 것 고침 · 설정 친구 탭의 '누굴까요?' 칸이 오른쪽으로 쏠리던 것 고침",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }

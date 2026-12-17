@@ -1,7 +1,7 @@
 {
- "version": "1.1.48",
+ "version": "1.1.49",
  "shell": "1.1.5",
- "notes": "가상 PC(Parallels) 모드: 친구 · 가방 가장자리 검은 테 없애고, 프로그램 1.1.13에서는 훨씬 촘촘하게 잘라 그림 깨짐 줄임",
+ "notes": "새 기능 안내 창에서 친구 이름과 기능이 붙어 보이던 것 고침 (양동 눈사람 → 계산기) · 사용 방법의 대사 바꾸기 설명에 NaN이 보이던 것 고침 · 설정 친구 탭의 '누굴까요?' 칸이 오른쪽으로 쏠리던 것 고침",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu",
  "base": {
   "version": "1.1.25",
@@ -263,6 +263,18 @@
     [
      "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.48.part",
      "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.48.part"
+    ]
+   ]
+  },
+  {
+   "from": "1.1.48",
+   "to": "1.1.49",
+   "size": 289838,
+   "sha256": "e188ba8dc8926971595831dc21efa218d98416329cc45625f379c9a323913a9a",
+   "parts": [
+    [
+     "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.49.part",
+     "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.49.part"
     ]
    ]
   }
