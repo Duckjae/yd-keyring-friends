@@ -1,7 +1,7 @@
 {
- "version": "1.1.57",
+ "version": "1.1.58",
  "shell": "1.1.5",
- "notes": "토토 전용 말풍선(게임 · 공연 · 업무 세 가지, 한 줄 · 두 줄 · 세 줄 · 좁은 화면) 적용 · 모든 친구에 고정핀 옆 '말풍선 켜기 · 끄기' 단추 (설정 친구 탭 '말풍선 보이기'와 같은 값)",
+ "notes": "14명 모두 같은 규격의 전용 말풍선(친구 얼굴 · 장면 장식, 한 줄 · 두 줄 · 세 줄 · 좁은 화면) · 고정핀 옆 얼굴 단추로 친구별 대사 켜기 · 끄기 (세절맛죠슴다 기능 알림은 그대로) · 토토 달리기 새 원화 40장 · 발자국은 발을 뗄 때 · 그래픽깨지라프 색연필 교표 · 세절맛죠슴다 자수 교표 · 교사용 계산기 성적 산출",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu",
  "base": {
   "version": "1.1.25",
@@ -371,6 +371,18 @@
     [
      "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.57.part",
      "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.57.part"
+    ]
+   ]
+  },
+  {
+   "from": "1.1.57",
+   "to": "1.1.58",
+   "size": 4840142,
+   "sha256": "b5a707ab00032268af125f28680385c1c7f2c63970fc372211ec26df48b4db34",
+   "parts": [
+    [
+     "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.58.part",
+     "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.58.part"
     ]
    ]
   }
