@@ -1,8 +1,8 @@
 {
- "version": "1.1.68",
+ "version": "1.1.69",
  "shell": "1.1.5",
  "size": 0,
  "packs": [],
- "notes": "커닝 금지! 시험 자리 배치 새 디자인 · 클릭 수정 · 교사용 계산기는 성적 산출부터 · 학기 순위(12월 28일 0시 마감 카운트다운 · 1위 시상 · 1위 기프티콘 받기 · 학기 일정)",
+ "notes": "자리 배치 게임: 칸과 단추가 더 잘 눌리게 · 결과 화면과 도움말 칸 간격을 넉넉하게",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
