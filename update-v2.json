@@ -1,7 +1,7 @@
 {
- "version": "1.1.67",
+ "version": "1.1.68",
  "shell": "1.1.5",
- "notes": "자리 배치 튜토리얼: [이전] · [다음]으로 설명을 앞뒤로 다시 볼 수 있어요 ([다음]을 누르면 대신 앉혀 줘요)",
+ "notes": "커닝 금지! 시험 자리 배치 새 디자인 · 클릭 수정 · 교사용 계산기는 성적 산출부터 · 학기 순위(12월 28일 0시 마감 카운트다운 · 1위 시상 · 1위 기프티콘 받기 · 학기 일정)",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu",
  "base": {
   "version": "1.1.25",
@@ -491,6 +491,18 @@
     [
      "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.67.part",
      "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.67.part"
+    ]
+   ]
+  },
+  {
+   "from": "1.1.67",
+   "to": "1.1.68",
+   "size": 7954148,
+   "sha256": "24c4f2eb873b707b21bc73240a52e4fb2c39bc03bc2bdf3ca2f850edbaccb8e2",
+   "parts": [
+    [
+     "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.68.part",
+     "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.68.part"
     ]
    ]
   }
