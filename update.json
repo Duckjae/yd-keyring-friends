@@ -1,8 +1,8 @@
 {
- "version": "1.1.66",
+ "version": "1.1.67",
  "shell": "1.1.5",
  "size": 0,
  "packs": [],
- "notes": "새 게임 '커닝 금지! 시험 자리 배치' (계산기 기능을 켜 보면 열려요 · 컨트롤러 인형에서 게임 고르기) · 대사 줄바꿈 다듬기",
+ "notes": "자리 배치 튜토리얼: [이전] · [다음]으로 설명을 앞뒤로 다시 볼 수 있어요 ([다음]을 누르면 대신 앉혀 줘요)",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
