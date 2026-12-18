@@ -1,7 +1,7 @@
 {
- "version": "1.1.73",
+ "version": "1.1.74",
  "shell": "1.1.5",
- "notes": "게임 단추를 어디를 눌러도 잘 눌리게 · 앉은 친구는 다시 눌러도 그대로",
+ "notes": "자리 배치: 위쪽 단추에 규칙 · 처음으로 · 나가기 글자 표시, 되돌리기 단추 없앰 · 순위를 더 안정적으로 불러오기",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu",
  "base": {
   "version": "1.1.25",
@@ -563,6 +563,18 @@
     [
      "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.73.part",
      "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.73.part"
+    ]
+   ]
+  },
+  {
+   "from": "1.1.73",
+   "to": "1.1.74",
+   "size": 235062,
+   "sha256": "72f033b4baefc0a35b254ddd5b2eb72f6c84c5859772e2f7ae71b6e2754a0a21",
+   "parts": [
+    [
+     "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.74.part",
+     "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.74.part"
     ]
    ]
   }
