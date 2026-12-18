@@ -1,7 +1,7 @@
 {
- "version": "1.1.60",
+ "version": "1.1.61",
  "shell": "1.1.5",
- "notes": "물개 대사 '교무부에 있을 때는 원, 투, 다 했다구요!' 삭제",
+ "notes": "오늘(12월 18일)은 급식에 랍스터! 가방 위에서 랍스터가 춤춰요 · 토토 대사 줄바꿈 2개 · 토토 발바닥까지 아이보리 털",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu",
  "base": {
   "version": "1.1.25",
@@ -407,6 +407,18 @@
     [
      "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.60.part",
      "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.60.part"
+    ]
+   ]
+  },
+  {
+   "from": "1.1.60",
+   "to": "1.1.61",
+   "size": 1282307,
+   "sha256": "1391bd621ab8c0b804adfe4d24182fed2e66b237213128d6d6654723689b274f",
+   "parts": [
+    [
+     "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.61.part",
+     "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.61.part"
     ]
    ]
   }
