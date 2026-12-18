@@ -1,8 +1,8 @@
 {
- "version": "1.1.63",
+ "version": "1.1.64",
  "shell": "1.1.5",
  "size": 0,
  "packs": [],
- "notes": "말풍선: 모든 친구 대사는 두 줄까지 · 글자 길이에 맞춰 말풍선 길이를 맞춰요 (짧으면 여백을 줄여요) · 물개 대사 다듬기",
+ "notes": "작은 개선과 안정화",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }

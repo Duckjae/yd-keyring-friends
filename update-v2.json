@@ -1,7 +1,7 @@
 {
- "version": "1.1.63",
+ "version": "1.1.64",
  "shell": "1.1.5",
- "notes": "말풍선: 모든 친구 대사는 두 줄까지 · 글자 길이에 맞춰 말풍선 길이를 맞춰요 (짧으면 여백을 줄여요) · 물개 대사 다듬기",
+ "notes": "작은 개선과 안정화",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu",
  "base": {
   "version": "1.1.25",
@@ -443,6 +443,18 @@
     [
      "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.63.part",
      "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.63.part"
+    ]
+   ]
+  },
+  {
+   "from": "1.1.63",
+   "to": "1.1.64",
+   "size": 331131,
+   "sha256": "bf42f6c69d29e1f1d4b2e95bad13b6de07ad9d137781345ea33b5ab9ea1d874e",
+   "parts": [
+    [
+     "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.64.part",
+     "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.64.part"
     ]
    ]
   }
