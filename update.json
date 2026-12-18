@@ -1,8 +1,8 @@
 {
- "version": "1.1.76",
+ "version": "1.1.77",
  "shell": "1.1.5",
  "size": 0,
  "packs": [],
- "notes": "점수 올린 뒤 순위가 빈 화면으로 나오던 문제 고침 · 잘못 친 X는 오른쪽 클릭이나 길게 눌러 지우기",
+ "notes": "자동 X를 켠 판은 점수 없음 · 점수 초기화 지원 · 잘못 친 X는 오른쪽 클릭이나 길게 눌러 지우기",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
