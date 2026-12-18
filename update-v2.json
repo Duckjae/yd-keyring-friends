@@ -1,7 +1,7 @@
 {
- "version": "1.1.70",
+ "version": "1.1.71",
  "shell": "1.1.5",
- "notes": "게임 고르기 카드에 기록 띠(급식 최고 기록 · 자리 배치 이번 학기 누적 점수) · 상장 축하 창과 내 상장함 · 게임 화면 선명하게 · 단추 누르는 범위 넉넉하게",
+ "notes": "단추가 한 번에 잘 눌리게 · 마우스를 올려도 글자 풍선이 안 뜨게 · 자리 배치 점수에 시간 · 힌트 · 자동 X 반영 · 게임 고르기 카드 글자 간격",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu",
  "base": {
   "version": "1.1.25",
@@ -527,6 +527,18 @@
     [
      "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.70.part",
      "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.70.part"
+    ]
+   ]
+  },
+  {
+   "from": "1.1.70",
+   "to": "1.1.71",
+   "size": 927070,
+   "sha256": "ae63fabc5493177b8d459b7754bd581cd4590b192d96b20c9dfd9d1befeb0d27",
+   "parts": [
+    [
+     "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.71.part",
+     "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.71.part"
     ]
    ]
   }
