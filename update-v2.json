@@ -1,7 +1,7 @@
 {
- "version": "1.1.74",
+ "version": "1.1.75",
  "shell": "1.1.5",
- "notes": "자리 배치: 위쪽 단추에 규칙 · 처음으로 · 나가기 글자 표시, 되돌리기 단추 없앰 · 순위를 더 안정적으로 불러오기",
+ "notes": "자리 배치: 다시 하기는 판만 비우고 시간은 이어져요 · 다시 도전은 새 문제 · 순위 화면 상태 표시",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu",
  "base": {
   "version": "1.1.25",
@@ -575,6 +575,18 @@
     [
      "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.74.part",
      "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.74.part"
+    ]
+   ]
+  },
+  {
+   "from": "1.1.74",
+   "to": "1.1.75",
+   "size": 235431,
+   "sha256": "24602dc77d2d87fe23ee2a97f748088136947ea42f5ab92db1dccb91e0f68885",
+   "parts": [
+    [
+     "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.75.part",
+     "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.75.part"
     ]
    ]
   }
