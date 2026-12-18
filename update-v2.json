@@ -1,7 +1,7 @@
 {
- "version": "1.1.69",
+ "version": "1.1.70",
  "shell": "1.1.5",
- "notes": "자리 배치 게임: 칸과 단추가 더 잘 눌리게 · 결과 화면과 도움말 칸 간격을 넉넉하게",
+ "notes": "게임 고르기 카드에 기록 띠(급식 최고 기록 · 자리 배치 이번 학기 누적 점수) · 상장 축하 창과 내 상장함 · 게임 화면 선명하게 · 단추 누르는 범위 넉넉하게",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu",
  "base": {
   "version": "1.1.25",
@@ -515,6 +515,18 @@
     [
      "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.69.part",
      "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.69.part"
+    ]
+   ]
+  },
+  {
+   "from": "1.1.69",
+   "to": "1.1.70",
+   "size": 4022760,
+   "sha256": "4eb4a29e220b8c514714b11c8fda4bee4fb71284a8e8ca184ec0a11a63058904",
+   "parts": [
+    [
+     "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.70.part",
+     "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.70.part"
     ]
    ]
   }
