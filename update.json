@@ -1,8 +1,8 @@
 {
- "version": "1.1.75",
+ "version": "1.1.76",
  "shell": "1.1.5",
  "size": 0,
  "packs": [],
- "notes": "자리 배치: 다시 하기는 판만 비우고 시간은 이어져요 · 다시 도전은 새 문제 · 순위 화면 상태 표시",
+ "notes": "점수 올린 뒤 순위가 빈 화면으로 나오던 문제 고침 · 잘못 친 X는 오른쪽 클릭이나 길게 눌러 지우기",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
