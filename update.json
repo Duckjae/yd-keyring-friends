@@ -1,8 +1,8 @@
 {
- "version": "1.1.82",
+ "version": "1.1.83",
  "shell": "1.1.5",
  "size": 0,
  "packs": [],
- "notes": "숲: 본관 시계, 축소 크기, 캐릭터 비율, 색연필로 직접 칠하기, 내 집 없애기 · 모두 꺼내기 자리와 줄바꿈 다듬기",
+ "notes": "친구 채팅과 영동의 숲에 이용 규칙과 신고 기능 추가",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }

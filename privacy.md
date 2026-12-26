@@ -1,10 +1,11 @@
 # 영동고 키링 친구들 — 개인정보 처리 안내
 
-영동고 키링 친구들(영키친)은 실명 · 연락처 · 이메일 같은 정보를 요구하지 않습니다. 다만 순위 · 친구 채팅 · 영동의 숲 · 기록 백업을 쓰면, 아래에 적은 정보가 영키친 서버(Google Apps Script와 구글 시트)에 저장됩니다.
+영동고 키링 친구들(영키친)은 실명 · 연락처 · 이메일 같은 정보를 요구하지 않습니다. 다만 순위 · 친구 채팅 · 영동의 숲 · 신고 · 기록 백업을 쓰면, 아래에 적은 정보가 영키친 서버(Google Apps Script와 구글 시트)에 저장됩니다.
 
 - **게임 순위 · 친구 채팅**: 순위에 올린 닉네임과 기록, 채팅에 쓴 이름과 글, 컴퓨터를 구분하는 임의의 번호가 저장됩니다.
-- **영동의 숲**: 직접 정한 이름, 집과 눈사람의 모양 · 문구, 집 안 꾸미기와 초대 목록, 산책하며 나눈 대화가 저장되고 다른 이용자에게 보일 수 있습니다. 산책 위치와 집 안에서 한 말은 잠깐만 쓰고 기록으로 남기지 않습니다. 도어락 번호는 알아볼 수 없게 바꾸어 저장합니다.
+- **영동의 숲**: 직접 정한 이름, 집과 눈사람의 모양 · 문구, 집 안 꾸미기와 초대 목록, 산책하며 나눈 대화가 저장되고 다른 이용자에게 보일 수 있습니다. 산책 위치와 집 안에서 한 말은 잠깐만 쓰고, 신고된 말이 아니면 기록으로 남기지 않습니다. 도어락 번호는 알아볼 수 없게 바꾸어 저장합니다.
 - **기록 백업**: 얻은 친구, 게임 점수와 기록, 사용 시간, 친구들이 걸은 거리가 고유 번호의 지문(원래 번호를 알 수 없게 바꾼 값)과 함께 저장됩니다. 설정 › 기타에서 끌 수 있습니다.
+- **신고**: 신고하면 신고한 글과 글쓴이 이름, 고른 이유, 신고한 컴퓨터를 구분하는 지문(원래 번호를 알 수 없게 바꾼 값)이 저장되고 관리자만 봅니다. 집 안에서 한 말도 신고하면 그 말은 기록에 남습니다.
 - 사용자가 직접 적은 대사, 메모, 바로 가기 사이트, 디데이, 설정 값은 **사용자 컴퓨터 안에만** 저장됩니다.
 - 화면 내용(대사·그림) 업데이트를 확인하려고 이 저장소(github.com/Duckjae/yd-keyring-friends)의 공개 파일을 내려받습니다. 이때 개인정보는 보내지 않습니다.
 - **날씨**: 영키친 서버(Google Apps Script)가 기상청 공공데이터에서 받아 둔 정해진 지역의 날씨를 받아 옵니다. 사용자 정보는 보내지 않습니다.
@@ -19,10 +20,11 @@
 
 # Yeongdong Keyring Friends — Privacy Policy
 
-Yeongdong Keyring Friends does not ask for real names, contact details or email. If you use rankings, chat, Yeongdong Forest or record backup, the data below is stored on the app's server (Google Apps Script and Google Sheets).
+Yeongdong Keyring Friends does not ask for real names, contact details or email. If you use rankings, chat, Yeongdong Forest, reports or record backup, the data below is stored on the app's server (Google Apps Script and Google Sheets).
 - Rankings and chat: the nickname, scores and messages you submit, and a random ID that tells computers apart.
-- Yeongdong Forest: the name you choose, your house, snowmen and their captions, room layout, invitations and walk conversations; other users may see them. Walking positions and words said inside houses are used briefly and not recorded. Door codes are stored only in hashed form.
+- Yeongdong Forest: the name you choose, your house, snowmen and their captions, room layout, invitations and walk conversations; other users may see them. Walking positions and words said inside houses are used briefly and not recorded unless reported. Door codes are stored only in hashed form.
 - Record backup: friends collected, game scores and records, running time and distance walked, stored with a hash of your ID. It can be turned off in Settings.
+- Reports: the reported content, its author's nickname, the chosen reason and a hash identifying the reporting computer are stored and seen only by the administrator. Words said inside a house are recorded only if someone reports them.
 - Lines, memos, shortcuts, D-days and settings stay on the user's computer.
 - Public content-update files are downloaded from this repository; no personal data is sent.
 - Weather: the forecast for one fixed area, taken from the Korea Meteorological Administration, is fetched from the app's server. No user data is sent.

@@ -1,7 +1,7 @@
 {
- "version": "1.1.82",
+ "version": "1.1.83",
  "shell": "1.1.5",
- "notes": "숲: 본관 시계, 축소 크기, 캐릭터 비율, 색연필로 직접 칠하기, 내 집 없애기 · 모두 꺼내기 자리와 줄바꿈 다듬기",
+ "notes": "친구 채팅과 영동의 숲에 이용 규칙과 신고 기능 추가",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu",
  "base": {
   "version": "1.1.25",
@@ -675,6 +675,18 @@
     [
      "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.82.part",
      "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.82.part"
+    ]
+   ]
+  },
+  {
+   "from": "1.1.82",
+   "to": "1.1.83",
+   "size": 485310,
+   "sha256": "828753339c321e89e5c7baf4de1a9900043b1255b22eb05d863fc6e7b3a46fa1",
+   "parts": [
+    [
+     "https://raw.githubusercontent.com/Duckjae/yd-keyring-friends/main/yd-1.1.83.part",
+     "https://cdn.jsdelivr.net/gh/Duckjae/yd-keyring-friends@main/yd-1.1.83.part"
     ]
    ]
   }
