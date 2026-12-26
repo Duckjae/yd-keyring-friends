@@ -1,8 +1,8 @@
 {
- "version": "1.1.80",
+ "version": "1.1.81",
  "shell": "1.1.5",
  "size": 0,
  "packs": [],
- "notes": "친구 채팅(물개): 얼굴 · 닉네임을 고르고 메시지를 남기는 실시간 방명록",
+ "notes": "새 기능 '등교해요, 영동의 숲': 우리 학교를 산책하고, 내 집과 눈사람을 꾸며요. 내 고유 번호로 기록 이어 하기, 게임 화면 이동 단추, 연락처와 시간표 개선",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
