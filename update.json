@@ -1,8 +1,8 @@
 {
- "version": "1.1.83",
+ "version": "1.1.84",
  "shell": "1.1.5",
  "size": 0,
  "packs": [],
- "notes": "친구 채팅과 영동의 숲에 이용 규칙과 신고 기능 추가",
+ "notes": "영동의 숲에 학교 전체를 보는 지도 추가",
  "page": "https://claude.ai/artifact/NcSSpNnNxBBnyLuXqSgwVu"
 }
